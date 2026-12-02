@@ -1,0 +1,16 @@
+id = "wire"
+name = "Wire"
+description = "The Wire hardware description language: highlighting, outline and the `wire lsp` language server."
+version = "0.1.0"
+schema_version = 1
+authors = ["Luka"]
+repository = "https://github.com/wire-lang/zed-wire"
+
+[grammars.wire]
+repository = "https://github.com/wire-lang/tree-sitter-wire"
+# A commit of tree-sitter-wire. Zed checks it out into grammars/wire.
+rev = "4424ae9c349fd655a8d2c7f59bc60d33d5294f36"
+
+[language_servers.wire]
+name = "Wire"
+languages = ["Wire"]
