@@ -9,7 +9,7 @@ repository = "https://github.com/wire-lang/zed-wire"
 [grammars.wire]
 repository = "https://github.com/wire-lang/tree-sitter-wire"
 # A commit of tree-sitter-wire. Zed checks it out into grammars/wire.
-rev = "4424ae9c349fd655a8d2c7f59bc60d33d5294f36"
+rev = "644719c63338bfd0cdcc459d5eb8d0e0532b7254"
 
 [language_servers.wire]
 name = "Wire"
