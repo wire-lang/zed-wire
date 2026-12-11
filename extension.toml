@@ -1,4 +1,4 @@
-id = "wire"
+id = "wire-lang"
 name = "Wire"
 description = "The Wire hardware description language: highlighting, outline and the `wire lsp` language server."
 version = "0.1.0"
